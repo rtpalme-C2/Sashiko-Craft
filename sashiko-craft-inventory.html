@@ -82,7 +82,7 @@
   .sync-actions { display:flex; gap:8px; }
   .btn-sync {
     font-family:'Plus Jakarta Sans',sans-serif; font-size:.63rem; font-weight:500;
-    letter-spacing:.1em; text-transform:uppercase;
+    letter-spacing:.1em; text-transform:none;
     padding:5px 14px; border-radius:20px; border:1px solid rgba(184,150,90,.35);
     background:transparent; color:var(--brass-light); cursor:pointer; transition:all .18s;
   }
@@ -117,7 +117,7 @@
   .pat-modal p { font-size:.79rem; color:var(--text-mid); line-height:1.6; margin-bottom:1rem; }
   .pat-modal strong { font-weight:500; }
   .pat-modal p a { color:var(--np-accent); }
-  .pat-field label { display:block; font-size:.63rem; text-transform:uppercase; letter-spacing:.12em; color:var(--text-faint); margin-bottom:.3rem; }
+  .pat-field label { display:block; font-size:.63rem; text-transform:none; letter-spacing:.12em; color:var(--text-faint); margin-bottom:.3rem; }
   .pat-field input {
     width:100%; padding:8px 12px; border:1.5px solid var(--np-mist); border-radius:8px;
     font-family:'Plus Jakarta Sans',sans-serif; font-size:.82rem; color:var(--ink);
@@ -128,13 +128,13 @@
   .btn-pat-cancel {
     flex:1; padding:8px; border:1.5px solid var(--np-mist); border-radius:8px;
     background:white; font-family:'Plus Jakarta Sans',sans-serif; font-size:.74rem;
-    letter-spacing:.08em; text-transform:uppercase; cursor:pointer; color:var(--text-faint); transition:all .15s;
+    letter-spacing:.08em; text-transform:none; cursor:pointer; color:var(--text-faint); transition:all .15s;
   }
   .btn-pat-cancel:hover { border-color:var(--np-accent); color:var(--np-accent); }
   .btn-pat-save {
     flex:2; padding:8px; border:none; border-radius:8px; background:var(--np-deep); color:white;
     font-family:'Plus Jakarta Sans',sans-serif; font-size:.74rem; font-weight:500;
-    letter-spacing:.08em; text-transform:uppercase; cursor:pointer; transition:background .15s;
+    letter-spacing:.08em; text-transform:none; cursor:pointer; transition:background .15s;
   }
   .btn-pat-save:hover { background:var(--np-main); }
 
@@ -210,7 +210,7 @@
   .summary { display:flex; gap:16px; padding:20px 40px 4px; flex-wrap:wrap; }
   .stat { background:white; border:1px solid var(--np-mist); border-radius:12px; padding:12px 20px; text-align:center; min-width:100px; }
   .stat-num { font-family:'Plus Jakarta Sans',sans-serif; font-size:1.8rem; font-weight:500; color:var(--np-main); line-height:1; }
-  .stat-label { font-size:.68rem; text-transform:uppercase; letter-spacing:.07em; color:var(--text-faint); margin-top:3px; }
+  .stat-label { font-size:.68rem; text-transform:none; letter-spacing:.07em; color:var(--text-faint); margin-top:3px; }
 
   .chips { display:flex; flex-wrap:wrap; gap:6px; padding:12px 40px 0; }
   .chip {
@@ -244,7 +244,7 @@
   .card-detail { font-size:.71rem; color:var(--text-dim); line-height:1.45; }
   .card-detail strong { color:var(--text-mid); font-weight:500; }
   .card-meta { display:flex; align-items:center; justify-content:flex-end; padding:5px 12px 7px; border-top:1px solid rgba(200,220,232,.5); gap:4px; }
-  .badge { font-size:.58rem; font-weight:500; letter-spacing:.05em; text-transform:uppercase; padding:2px 9px; border-radius:20px; white-space:nowrap; }
+  .badge { font-size:.58rem; font-weight:500; letter-spacing:.05em; text-transform:none; padding:2px 9px; border-radius:20px; white-space:nowrap; }
   .badge-in-stock  { background:var(--ok-bg); color:var(--ok-text); }
   .badge-on-order  { background:var(--info-bg); color:var(--info-text); }
   .badge-to-order  { background:var(--neutral-bg); color:var(--neutral-text); }
@@ -309,7 +309,7 @@
   @keyframes slideUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
   .modal h2 { font-family:'Plus Jakarta Sans',sans-serif; font-size:1.35rem; font-weight:500; color:var(--np-deep); margin-bottom:1.25rem; }
   .field { margin-bottom:.9rem; }
-  .field label { display:block; font-size:.65rem; text-transform:uppercase; letter-spacing:.12em; color:var(--text-faint); margin-bottom:.3rem; }
+  .field label { display:block; font-size:.65rem; text-transform:none; letter-spacing:.12em; color:var(--text-faint); margin-bottom:.3rem; }
   .field input, .field select, .field textarea {
     width:100%; padding:7px 10px; border:1.5px solid var(--np-mist); border-radius:8px;
     font-family:'Plus Jakarta Sans',sans-serif; font-size:.82rem; color:var(--ink);
@@ -323,13 +323,13 @@
   .btn-cancel {
     flex:1; padding:8px; border:1.5px solid var(--np-mist); border-radius:8px;
     background:white; font-family:'Plus Jakarta Sans',sans-serif; font-size:.74rem;
-    letter-spacing:.08em; text-transform:uppercase; cursor:pointer; color:var(--text-faint); transition:all .15s;
+    letter-spacing:.08em; text-transform:none; cursor:pointer; color:var(--text-faint); transition:all .15s;
   }
   .btn-cancel:hover { border-color:var(--np-accent); color:var(--np-accent); }
   .btn-save {
     flex:2; padding:8px; border:none; border-radius:8px; background:var(--np-deep); color:white;
     font-family:'Plus Jakarta Sans',sans-serif; font-size:.74rem; font-weight:500;
-    letter-spacing:.08em; text-transform:uppercase; cursor:pointer; transition:background .15s;
+    letter-spacing:.08em; text-transform:none; cursor:pointer; transition:background .15s;
   }
   .btn-save:hover { background:var(--np-main); }
 
@@ -383,7 +383,7 @@
     <span id="sync-label">Not connected to GitHub</span>
   </div>
   <div class="sync-actions">
-    <button class="btn-sync" id="btn-reset" onclick="resetLocalData()">Reset local data</button>
+    <button class="btn-sync" id="btn-reset" onclick="resetLocalData()">Reset Local Data</button>
     <button class="btn-sync" id="btn-disconnect" style="display:none" onclick="disconnectGitHub()">Disconnect</button>
     <button class="btn-sync primary" id="btn-connect" onclick="openPATModal()">Connect GitHub</button>
   </div>
@@ -423,7 +423,7 @@
     <div class="sec" id="sheet-color-sec"><h5>COLOR</h5><div class="opts" id="sheet-color"></div></div>
     <div class="sec" id="sheet-reorder-sec"><h5>RATING</h5><div class="opts" id="sheet-reorder"></div></div>
     <div class="sec" id="sheet-sort-sec"><h5>SORT BY</h5><div class="opts" id="sheet-sort"></div></div>
-    <div class="sh-foot"><button class="clear" onclick="clearFilters()">Clear all</button><button class="apply" id="sheet-apply" onclick="closeFilterSheet()">Show items</button></div>
+    <div class="sh-foot"><button class="clear" onclick="clearFilters()">Clear All</button><button class="apply" id="sheet-apply" onclick="closeFilterSheet()">Show Items</button></div>
   </div>
 </div>
 
@@ -1148,7 +1148,7 @@ function openFilterSheet(mode) {
   bd.classList.add('open');
   document.body.style.overflow = 'hidden';
   var title = document.querySelector('#filter-backdrop .sh-head b');
-  if (title) title.textContent = (mode === 'sort') ? 'Sort by' : 'Filters';
+  if (title) title.textContent = (mode === 'sort') ? 'Sort By' : 'Filters';
   if (mode === 'sort') {
     setTimeout(function() {
       var sortSec = document.getElementById('sheet-sort-sec');
@@ -1310,7 +1310,7 @@ function openModal(id) {
   document.getElementById('f-status').value       = s?.status       ||'in-stock';
   document.getElementById('f-use').value          = s?.use          ||'collection';
   document.getElementById('f-swatch').value       = s?.swatch       ||'';
-  document.getElementById('f-color').innerHTML    = '<option value="">— Not set</option>' + COLOR_FAMILIES.map(([id,l])=>`<option value="${id}">${l}</option>`).join('');
+  document.getElementById('f-color').innerHTML    = '<option value="">— Not Set</option>' + COLOR_FAMILIES.map(([id,l])=>`<option value="${id}">${l}</option>`).join('');
   document.getElementById('f-color').value        = s?.colorFamily  ||'';
   document.getElementById('f-notes').value        = s?.note         ||'';
   setReorderModal(s?.reorder || null);
