@@ -366,7 +366,10 @@
   .sync-actions .btn-sync { min-height:44px; font-size:.75rem; letter-spacing:.03em; }
   .section-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:18px 40px; }
   .section-nav button { text-align:left; padding:12px 16px; min-height:58px; background:white; border:1px solid var(--np-thread); border-radius:12px; color:var(--ink); font-family:inherit; font-size:.9rem; font-weight:500; cursor:pointer; }
-  .section-nav button[aria-pressed="true"] { background:var(--np-mist); border-color:var(--np-main); }
+  .section-nav button[aria-pressed="true"] {
+    background:var(--np-mist); border-color:var(--np-main);
+    box-shadow:3px 3px var(--brass);
+  }
   .inventory-nav { grid-template-columns:repeat(4,minmax(0,1fr)); }
   .inventory-nav button { min-height:96px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:3px; }
   .inventory-nav .inventory-count { font-size:1.65rem; line-height:1.15; font-weight:400; }
@@ -375,7 +378,7 @@
   .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; padding-top:8px; }
   .summary-heading { margin:12px 40px 4px; font-size:1rem; font-weight:500; }
   .stat { min-width:0; padding:14px 10px; text-align:left; }
-  button.stat { color:inherit; font:inherit; cursor:pointer; min-height:72px; }
+  button.stat { color:inherit; font:inherit; cursor:pointer; min-height:72px; box-shadow:0 2px 8px var(--shadow); }
   button.stat:hover { background:var(--np-mist); border-color:var(--np-main); }
   .stat-num { font-weight:400; line-height:1.15; }
   .stat-label { font-size:.8rem; color:var(--ink); letter-spacing:.02em; }
@@ -392,7 +395,10 @@
   .native-dialog .sh-foot { display:flex; gap:10px; justify-content:flex-end; margin-top:14px; padding:0; }
   .native-dialog button { min-height:44px; font-family:inherit; }
   .native-dialog .opt { border:1px solid var(--np-thread); border-radius:14px; color:var(--ink); background:white; padding:5px 12px; cursor:pointer; }
-  .native-dialog .opt.on { background:var(--np-mist); border-color:var(--np-main); }
+  .native-dialog .opt.on {
+    background:var(--np-mist); border-color:var(--np-main);
+    box-shadow:3px 3px var(--brass);
+  }
   .native-dialog .opts { display:flex; gap:6px; flex-wrap:wrap; }
   .recovery-actions { display:grid; gap:8px; margin:12px 0; }
   .recovery-actions button, .native-dialog .sh-foot button { background:var(--paper); color:var(--ink); border:1px solid var(--np-thread); border-radius:12px; padding:6px 12px; cursor:pointer; }
